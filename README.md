@@ -3,35 +3,35 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/location-Slovakia-00FF41?style=for-the-badge&labelColor=020603" alt="Location: Slovakia" />
-  <img src="https://img.shields.io/badge/status-online-00FF41?style=for-the-badge&labelColor=020603" alt="Status: online" />
-  <img src="https://img.shields.io/badge/mode-learning-00FF41?style=for-the-badge&labelColor=020603" alt="Mode: learning" />
+  <img src="https://img.shields.io/badge/location-Slovakia-D97757?style=for-the-badge&labelColor=1F1E1D" alt="Location: Slovakia" />
+  <img src="https://img.shields.io/badge/status-online-D97757?style=for-the-badge&labelColor=1F1E1D" alt="Status: online" />
+  <img src="https://img.shields.io/badge/mode-learning-D97757?style=for-the-badge&labelColor=1F1E1D" alt="Mode: learning" />
 </p>
 
 <br />
 
 ```console
-dejvid@claude:~$ whoami
-> vibe-coder focused on personal projects and optimization
+dejvid@slovakia:~$ whoami
+> builder and tinkerer who learns by making things
 
-dejvid@claude:~$ cat interests.txt
-> apps · AI & self-hosted LLMs · game mods
+dejvid@slovakia:~$ cat interests.txt
+> apps · AI & self-hosted LLMs · Docker & Linux servers · game mods
 
-dejvid@claude:~$ echo $STATUS
-> optimizing the game that shall not be named
+dejvid@slovakia:~$ echo $STATUS
+> always learning something new_
 ```
 
 <br />
 
-<h3>&gt; stack</h3>
+<h3>stack</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,java,cs,python,vite,supabase,androidstudio,docker,linux,git&perline=12&theme=dark" alt="JavaScript, HTML, CSS, Java, C#, Python, Rust, Git" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,java,cs,python,vite,supabase,androidstudio,docker,linux,git&perline=12&theme=dark" alt="JavaScript, HTML, CSS, Java, C#, Python, Vite, Supabase, Android Studio, Docker, Linux, Git" />
 </p>
 
 <br />
 
-<h3>&gt; activity</h3>
+<h3>activity</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dejvidkou/dejvidkou/output/github-snake-dark.svg" />
