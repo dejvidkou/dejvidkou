@@ -26,7 +26,7 @@ dejvid@claude:~$ echo $STATUS
 <h3>&gt; stack</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,java,cs,python,vite,supabase,androidstudio,docker,linux,git&perline=12&theme=dark" alt="JavaScript, HTML, CSS, Java, C#, Python, Vite, Supabase, Android Studio, Docker, Linux, Git" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,java,cs,python,vite,supabase,androidstudio,docker,linux,git&perline=12&theme=dark" alt="JavaScript, HTML, CSS, Java, C#, Python, Rust, Git" />
 </p>
 
 <br />
