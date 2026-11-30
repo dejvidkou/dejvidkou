@@ -12,7 +12,7 @@
 
 ```console
 dejvid@slovakia:~$ whoami
-> economics & management student who builds things with code on the side
+> builder and tinkerer who learns by making things
 
 dejvid@slovakia:~$ cat interests.txt
 > apps · AI & self-hosted LLMs · Docker & Linux servers · game mods
