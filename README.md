@@ -11,14 +11,14 @@
 <br />
 
 ```console
-dejvid@slovakia:~$ whoami
-> builder and tinkerer who learns by making things
+dejvid@claude:~$ whoami
+> vibe-coder focused on personal projects and optimization
 
-dejvid@slovakia:~$ cat interests.txt
-> apps · AI & self-hosted LLMs · Docker & Linux servers · game mods
+dejvid@claude:~$ cat interests.txt
+> apps · AI & self-hosted LLMs · game mods
 
-dejvid@slovakia:~$ echo $STATUS
-> always learning something new_
+dejvid@claude:~$ echo $STATUS
+> optimizing the game that shall not be named
 ```
 
 <br />
@@ -26,7 +26,7 @@ dejvid@slovakia:~$ echo $STATUS
 <h3>stack</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,java,cs,python,vite,supabase,androidstudio,docker,linux,git&perline=12&theme=dark" alt="JavaScript, HTML, CSS, Java, C#, Python, Vite, Supabase, Android Studio, Docker, Linux, Git" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,java,cs,python,vite,supabase,androidstudio,docker,linux,git&perline=12&theme=dark" alt="JavaScript, HTML, CSS, Java, C#, Python, Rust, Git" />
 </p>
 
 <br />
